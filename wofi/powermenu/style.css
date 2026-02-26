@@ -1,0 +1,50 @@
+* {
+	font-family: FantasqueSansMono, "Font Awesome 6 Free", "Font Awesome 6 Free Regular";
+	font-size: 90px;
+}
+
+window {
+	margin: 0px;
+
+	border: 1px solid #777777;
+	#background-color: rgba(0, 10, 23, 0.99);
+	background-color: rgba(12, 12, 12, 0.99);
+	border-radius: 20px;
+}
+
+#input {
+	padding: 0px; 
+	opacity: 0;
+	min-height: 0;
+	border: none;
+	margin-top:-700px;
+	margin-bottom:-800px;
+}
+
+#text {
+	text-align: center;
+	color: #777777;
+	margin-left: auto;
+	margin-right: auto;
+}
+
+#entry {
+	border: none; 
+	background-color: transparent;
+	min-width: 120px;
+	min-height: 120px;
+}
+
+#entry:selected {
+	outline: none;
+}
+
+#entry:selected #text {
+	color: #ffffff;
+}
+
+#input:focus {
+	border: 1px solid rgba(255, 255, 255, 0.8);
+	outline: none;
+	box-shadow: none;
+}

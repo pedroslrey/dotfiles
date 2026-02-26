@@ -1,0 +1,44 @@
+* {
+	font-family: FantasqueSansMono, "Font Awesome 6 Free", "Font Awesome 6 Free Regular";
+	font-size: 22px;
+}
+
+window {
+	margin: 0px;
+	padding: 0px;
+
+	border: none; 
+	background-color: #151515 
+}
+
+#input {
+	padding: 3px; 
+	margin: 5px;
+	color: #ffffff;
+	border: 0px solid transparent;
+	background-color: rgba(40, 40, 40, 0.6);
+	caret-color: #ffffff;
+}
+
+#text {
+	color: #ffffff
+}
+
+#img {
+	margin-right:3px;
+	margin-left:6px;
+}
+
+#entry:selected {
+	margin: 5px;
+	outline: none;
+	border-radius: 10px;
+	border: 1px solid #ffffff; 
+	background: none;
+}
+
+#input:focus {
+	border: 1px solid rgba(255, 255, 255, 0.8);
+	outline: none;
+	box-shadow: none;
+}

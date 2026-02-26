@@ -1,0 +1,193 @@
+{
+  /*
+  "modules": [
+    "title",
+    "separator",
+    "os",
+    "host",
+    "kernel",
+    "uptime",
+    //"packages",
+    "shell",
+    "display",
+    "de",
+    "wm",
+    "wmtheme",
+    "theme",
+    "icons",
+    "font",
+    "cursor",
+    "terminal",
+    "terminalfont",
+    "cpu",
+    "gpu",
+    "memory",
+    //"swap",
+    "disk",
+    //"localip",
+    "battery",
+    "poweradapter",
+    "locale",
+    "break",
+    "colors"
+  ],
+  */
+
+  "logo": {
+    "type": "chafa",            // 'auto' works, but 'kitty' or 'iterm' is more specific
+    "source": ".config/fastfetch/image.png",
+    "chafa": { "bg": "transparent" },
+    "padding": {
+        "top": 2,
+        "right": 2,
+        "left": 2
+    }
+  },
+
+  "modules": [
+    "break",
+    /*
+     * OS
+     */
+    {
+      "type": "os",
+      "key": "OS   ",
+      "keyColor": "red"
+    },
+    {
+      "type": "kernel",
+      "key": " ├  ",
+      "keyColor": "red"
+    },
+    {
+      "type": "wm",
+      "key": " ├  ",
+      "keyColor": "red"
+    },
+    {
+      "type": "packages",
+      "key": " └ 󰏖 ",
+      "keyColor": "red"
+    },
+    "break",
+    /*
+     * Terminal Emulator
+     */
+    {
+      "type": "terminal",
+      "key": "TE   ",
+      "keyColor": "cyan"
+    },
+    {
+      "type": "terminalfont",
+      "key": " ├  ",
+      "keyColor": "cyan"
+    },
+    {
+      "type": "shell",
+      "key": " └  ",
+      "keyColor": "cyan"
+    },
+    /*
+     * Desktop Environment
+     */
+    
+    
+    
+    "break",
+    /*
+     * PC
+     */
+    {
+      "type": "host",
+      "format": "{name}",
+      "key": "PC   ",
+      "keyColor": "yellow"
+    },
+    {
+      "type": "cpu",
+      "format": "{1} ({3})",
+      "key": " ├  ",
+      "keyColor": "yellow"
+    },
+    {
+      "type": "gpu",
+      "format": "{1}",
+      "key": " ├ 󰢮 ",
+      "keyColor": "yellow"
+    },
+    {
+      "type": "memory",
+      "key": " ├  ",
+      "keyColor": "yellow"
+    },
+    /*{
+        "type": "battery",
+        "key": " ├  ",
+        "keyColor": "yellow"
+    },
+    {
+        "type": "poweradapter",
+        "key": " ├  ",
+        "keyColor": "yellow"
+    },
+    {
+        "type": "localip",
+        "key": " ├ 󰩟 ",
+        "keyColor": "yellow"
+    },
+    {
+        "type": "locale",
+        "key": " ├  ",
+        "keyColor": "yellow"
+    },*/
+    {
+      "type": "disk",
+      "key": " ├  ", // 󰋊
+      "keyColor": "yellow",
+      "showReadOnly": false,
+      "showExternal": true,
+      "showSubvolumes": false
+    },
+    {
+      "type": "monitor",
+      "key": " └  ",
+      "format": "{2}x{3} @ {5}Hz",
+      "keyColor": "yellow"
+    },
+    "break",
+    "colors"
+  ],
+  "display": {
+    "separator": " ➜  ", // Separator between keys and values
+    "key": {
+      "type": "string" // string, icon, both, or none
+    },
+    "bar": {
+      "width": 10, // Width of percentage bars
+      "char": {
+        "elapsed": "■" // Character for elapsed portion
+      },
+      "charTotal": "-" // Character for total portion
+    },
+    "percent": {
+      "type": 9 // 1=number, 2=bar, 3=both, 9=colored number
+      /*, "color": {
+        "green": "green",
+        "yellow": "light_yellow",
+        "red": "light_red"
+      }*/
+    }
+  },
+  "logo": {
+    //"source": "~/.config/fastfetch/logo.png",
+    "type": "auto",
+    "position": "left",
+    "width": 20,
+    "padding": {
+      "top": 1,
+      "left": 0,
+      "right": 2,
+    },
+  },
+}

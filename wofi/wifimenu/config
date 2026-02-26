@@ -1,0 +1,8 @@
+prompt=Search...
+width=450
+height=100%
+columns=1
+location=top_left
+image_size=24
+no_sort=true
+hide_scroll=true

@@ -1,0 +1,28 @@
+* {
+	font-family: FantasqueSansMono;
+	font-size: 20px;
+}
+
+window {
+	background-color: #0c0c0c;
+}
+
+#clock-label {
+	font-size: 100px;
+	font-weight: bold;
+	color: white;
+}
+
+button {
+	background-color: transparent;
+	background-image: none;
+	box-shadow: none;
+	outline: none;
+	color: transparent;
+	border: none;
+}
+
+entry {
+	background-color: rgba(40, 40, 40, 0.3);
+	color: #ffffff;
+}

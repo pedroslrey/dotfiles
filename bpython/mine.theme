@@ -1,0 +1,21 @@
+[syntax]
+keyword = b
+name = w
+comment = b
+string = m
+error = r
+number = b
+operator = w
+punctuation = w
+token = C
+paren = R
+
+[interface]
+# XXX: gnome-terminal appears to be braindead. The cursor will disappear unless
+# you set the background colour to "d".
+background = d
+output = w
+main = c
+prompt = c
+prompt_more = g
+right_arrow_suggestion = K

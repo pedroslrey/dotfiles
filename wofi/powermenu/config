@@ -1,0 +1,11 @@
+show=drun
+width=756
+height=100
+lines=1
+columns=6
+valign=center
+location=center
+allow_images=true
+image_size=64
+no_sort=true
+content_halign=center
